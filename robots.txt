@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linklarkgrab.github.io/fortnite-doomsday-map-overlay/sitemap.xml
